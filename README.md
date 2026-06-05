@@ -1,16 +1,29 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Gurkiran Deol</h1>
 
-<!--
-**Gurkirandeol001/Gurkirandeol001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Software Developer | Java | Spring Boot | Angular | AWS
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 💼 Ex-TCS Software Developer
+- 🌱 Learning System Design & Cloud Architecture
+- 💻 Solving DSA on LeetCode
+- 🎯 Targeting Software Developer Roles
+- 🇦🇺 Based in Australia
+
+---
+
+### 🛠 Tech Stack
+
+Java • Spring Boot • Angular • AWS • Docker • Kubernetes • MySQL • Git
+
+---
+
+### 📫 Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/gurkiran-deol-630379180/
+
+Email: deolgurkiran@gmail.com
